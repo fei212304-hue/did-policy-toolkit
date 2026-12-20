@@ -1,13 +1,13 @@
-# cbec-did-toolkit
+# did-policy-toolkit
 
 跨境电商综试区政策（DID）对上市公司影响的一站式实证分析工具包。
 
 把「政策冲击 → 企业行为」的 DID 研究流程做成**可复用模块**：数据合并 → 政策虚拟变量构建 → 论文格式图表 → 平行趋势检验 → **被解释变量口径诊断** → **异质性检验** → **三线表自动导出**。换数据、换被解释变量只需改一个配置文件，不用动功能源码。同时提供 Python 与 Stata 两套实现。
 
-[![tests](https://github.com/fei212304-hue/cbec-did-toolkit/actions/workflows/test.yml/badge.svg)](https://github.com/fei212304-hue/cbec-did-toolkit/actions/workflows/test.yml)
+[![tests](https://github.com/fei212304-hue/did-policy-toolkit/actions/workflows/test.yml/badge.svg)](https://github.com/fei212304-hue/did-policy-toolkit/actions/workflows/test.yml)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 
-[在线展示页（GitHub Pages）](https://fei212304-hue.github.io/cbec-did-toolkit/)
+[在线展示页（GitHub Pages）](https://fei212304-hue.github.io/did-policy-toolkit/)
 
 > **v2 更新**：新增功能 5–7（口径诊断、异质性检验、三线表导出），原有功能 1–4 未改动。
 > 为什么需要「口径诊断」这个看起来多余的一步？见 [docs/PITFALLS.md](docs/PITFALLS.md) 第 1 条。
@@ -33,7 +33,7 @@
 ## 目录结构
 
 ```
-cbec-did-toolkit/
+did-policy-toolkit/
 ├── README.md                  本文件
 ├── LICENSE                    CC BY-NC 4.0 许可（非商业）
 ├── requirements.txt           Python 依赖
@@ -218,7 +218,7 @@ GitHub Actions 在每次 push / PR 时自动跑同一套测试。`tests/test_het
 | 原始值 | Wald χ²(7) = 6.46，**p = 0.487** 通过 | +0.169（p = 0.007） |
 | 剔除 >100% / 5%-95% 缩尾 / 先剔后缩 | **p = 0.005~0.012，全部被拒绝** | 0.001~0.006 |
 
-同时，基准 DID 系数随口径从 0.0986 掉到 0.0011，**相差 88 倍**。也就是说：能通过前定检验的口径都保留了右尾观测，而真正清掉右尾的口径前定检验全部不通过。因此本仓库**不宣称**「政策显著降低企业代理成本」，只把它作为工具链的演示数据集。完整矩阵见 `output/tables/口径诊断_敏感性矩阵.csv`，讨论见 `docs/PITFALLS.md` 与[展示页](https://fei212304-hue.github.io/cbec-did-toolkit/)的「这个工具查出了什么」一节。
+同时，基准 DID 系数随口径从 0.0986 掉到 0.0011，**相差 88 倍**。也就是说：能通过前定检验的口径都保留了右尾观测，而真正清掉右尾的口径前定检验全部不通过。因此本仓库**不宣称**「政策显著降低企业代理成本」，只把它作为工具链的演示数据集。完整矩阵见 `output/tables/口径诊断_敏感性矩阵.csv`，讨论见 `docs/PITFALLS.md` 与[展示页](https://fei212304-hue.github.io/did-policy-toolkit/)的「这个工具查出了什么」一节。
 
 > 统计量口径说明：linearmodels 的 `wald_test` 返回 χ²(q) 统计量，论文中应写「Wald χ² 检验」，不要误标为 F 值。
 

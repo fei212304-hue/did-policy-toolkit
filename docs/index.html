@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>cbec-did-toolkit · 跨境电商综试区政策 DID 分析工具包</title>
+<title>did-policy-toolkit · 跨境电商综试区政策 DID 分析工具包</title>
 <meta name="description" content="把「政策冲击 → 企业行为」的 DID 研究做成可跑通的模块：数据合并、政策变量构建、事件研究、被解释变量口径诊断、异质性检验、论文三线表。附带 5.5 万行真实面板上的实测发现与 6 个方法学陷阱。">
 <meta name="author" content="fei212304-hue">
 <meta name="theme-color" content="#2563eb">
-<link rel="canonical" href="https://fei212304-hue.github.io/cbec-did-toolkit/">
+<link rel="canonical" href="https://fei212304-hue.github.io/did-policy-toolkit/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="cbec-did-toolkit">
-<meta property="og:title" content="cbec-did-toolkit · 跨境电商综试区政策 DID 分析工具包">
+<meta property="og:site_name" content="did-policy-toolkit">
+<meta property="og:title" content="did-policy-toolkit · 跨境电商综试区政策 DID 分析工具包">
 <meta property="og:description" content="七步 DID 全流程 + 口径诊断 + 异质性检验 + 三线表导出。附带 5.5 万行面板上的实测发现：同一份数据，7 种口径的 DID 系数相差 88 倍。">
-<meta property="og:url" content="https://fei212304-hue.github.io/cbec-did-toolkit/">
-<meta property="og:image" content="https://fei212304-hue.github.io/cbec-did-toolkit/assets/fig1_trend.png">
+<meta property="og:url" content="https://fei212304-hue.github.io/did-policy-toolkit/">
+<meta property="og:image" content="https://fei212304-hue.github.io/did-policy-toolkit/assets/fig1_trend.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="cbec-did-toolkit · 跨境电商综试区政策 DID 分析工具包">
+<meta name="twitter:title" content="did-policy-toolkit · 跨境电商综试区政策 DID 分析工具包">
 <meta name="twitter:description" content="七步 DID 全流程 + 口径诊断 + 异质性检验 + 三线表导出。">
-<meta name="twitter:image" content="https://fei212304-hue.github.io/cbec-did-toolkit/assets/fig1_trend.png">
+<meta name="twitter:image" content="https://fei212304-hue.github.io/did-policy-toolkit/assets/fig1_trend.png">
 <style>
   :root{
     --bg:#f7f8fa; --card:#fff; --ink:#1f2329; --sub:#5b6470;
@@ -143,7 +143,7 @@
 
 <nav>
   <div class="wrap">
-    <span class="brand">cbec-did-toolkit</span>
+    <span class="brand">did-policy-toolkit</span>
     <div class="links">
       <a href="#features">功能</a>
       <a href="#findings">实测发现</a>
@@ -157,7 +157,7 @@
 
 <header>
   <div class="wrap">
-    <h1><span class="mono">cbec-did-toolkit</span></h1>
+    <h1><span class="mono">did-policy-toolkit</span></h1>
     <p class="lead">跨境电商综试区政策（DID）对上市公司影响 · 一站式实证分析工具包。</p>
     <p class="lead">把「政策冲击 → 企业行为」做成 <strong>七个可跑通的模块</strong>：数据合并 → 政策变量 → 事件研究 → 口径诊断 → 异质性检验 → 论文三线表。换数据、换被解释变量，只改一个配置文件。</p>
     <div class="badges">
@@ -168,7 +168,7 @@
       <span class="badge">CC BY-NC 4.0</span>
     </div>
     <div class="actions">
-      <a class="btn" href="https://github.com/fei212304-hue/cbec-did-toolkit">查看 GitHub 仓库 →</a>
+      <a class="btn" href="https://github.com/fei212304-hue/did-policy-toolkit">查看 GitHub 仓库 →</a>
       <a class="btn ghost" href="#start">三行命令跑起来</a>
     </div>
   </div>
@@ -184,43 +184,43 @@
         <span class="tag">模块 1</span>
         <h3>数据合并</h3>
         <p>财务面板 × 城市政策面板，按「省份 + 城市 + 年份」做 m:1 匹配。实测匹配 53,636 / 59,241 行（90.54%），未匹配样本可用 <code>_merge_policy</code> 筛出。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/data_merge.py">src/data_merge.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/data_merge.py">src/data_merge.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 2</span>
         <h3>DID 变量构建</h3>
         <p>八批 182 个综试区城市（截至 2025 年 4 月，无第九批），生成 Treat / Post / DID。面板含 315 城 × 26 年，其中 133 城为从未获批的对照组。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/policy_did.py">src/policy_did.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/policy_did.py">src/policy_did.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 3</span>
         <h3>论文格式折线图</h3>
         <p>五号宋体 + Times New Roman、图题在下、300dpi PNG + 矢量 PDF。提供拆分 / 合并 / 参考图三种版式，严格的版式无右边框。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/trend_plot.py">src/trend_plot.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/trend_plot.py">src/trend_plot.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 4</span>
         <h3>事件研究与平行趋势</h3>
         <p>双向固定效应 + 企业层面聚类，输出各期系数与 95% 置信区间，并报告政策前系数联合 Wald χ² 检验——不是靠肉眼看置信区间是否跨零。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/event_study.py">src/event_study.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/event_study.py">src/event_study.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 5 · v2</span>
         <h3>被解释变量口径诊断</h3>
         <p>7 种极端值处理口径各跑一遍基准回归，输出敏感性矩阵并判定稳健性等级。能识别「缩尾制造假阴性」——同一份数据 p 值可以在 0.05 与 0.61 之间跳。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/diagnose.py">src/diagnose.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/diagnose.py">src/diagnose.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 6 · v2</span>
         <h3>异质性检验</h3>
         <p>分组子样本回归 + 交互项模型 Wald 组间差异检验。回归前自动检查可识别性，连续变量按企业全期均值分组，防止分组本身被政策反噬。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/heterogeneity.py">src/heterogeneity.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/heterogeneity.py">src/heterogeneity.py →</a>
       </div>
       <div class="card">
         <span class="tag">模块 7 · v2</span>
         <h3>三线表与森林图</h3>
         <p>中文期刊三段线规范（1.5pt / 0.75pt / 1.5pt），列宽自动压进 15.8cm 版心并锁定 fixed 布局；森林图按维度配色、标注系数与显著性。</p>
-        <a class="more" href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/src/export.py">src/export.py →</a>
+        <a class="more" href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/src/export.py">src/export.py →</a>
       </div>
     </div>
   </section>
@@ -309,7 +309,7 @@
     <p class="sub">
       每一条都是真实踩过、并已在代码里加了防护和回归测试的。
       完整说明与复现代码见
-      <a href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/docs/PITFALLS.md">docs/PITFALLS.md</a>
+      <a href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/docs/PITFALLS.md">docs/PITFALLS.md</a>
       （文末另附一条 v1 阶段修过的坑，共 7 条）。
     </p>
     <ul class="pit">
@@ -327,8 +327,8 @@
     <p class="sub">仓库自带全部数据（含处理后的分析面板），clone 下来即可跑通全流程，无需另行下载。</p>
 
 <pre><code><span class="c"># 1. 克隆</span>
-git clone https://github.com/fei212304-hue/cbec-did-toolkit.git
-cd cbec-did-toolkit
+git clone https://github.com/fei212304-hue/did-policy-toolkit.git
+cd did-policy-toolkit
 
 <span class="c"># 2. 安装依赖（7 个包）</span>
 pip install -r requirements.txt
@@ -380,11 +380,11 @@ python -m unittest discover -s tests -v</code></pre>
 
 <footer>
   <div class="wrap">
-    <span>cbec-did-toolkit · 由 <a href="https://github.com/fei212304-hue">fei212304-hue</a> 维护</span>
+    <span>did-policy-toolkit · 由 <a href="https://github.com/fei212304-hue">fei212304-hue</a> 维护</span>
     <span>
-      <a href="https://github.com/fei212304-hue/cbec-did-toolkit/issues">问题反馈</a> ·
-      <a href="https://github.com/fei212304-hue/cbec-did-toolkit/blob/main/LICENSE">CC BY-NC 4.0</a> ·
-      <a href="https://github.com/fei212304-hue/cbec-did-toolkit">源码</a>
+      <a href="https://github.com/fei212304-hue/did-policy-toolkit/issues">问题反馈</a> ·
+      <a href="https://github.com/fei212304-hue/did-policy-toolkit/blob/main/LICENSE">CC BY-NC 4.0</a> ·
+      <a href="https://github.com/fei212304-hue/did-policy-toolkit">源码</a>
     </span>
   </div>
 </footer>
